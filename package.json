@@ -1,0 +1,7 @@
+{
+  "name": "tienda",
+  "version": "0.1.0",
+  "private": true,
+  "description": "API de ejemplo de TiendaCloud",
+  "scripts": { "test": "node --test" }
+}
