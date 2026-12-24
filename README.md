@@ -7,3 +7,8 @@ API de ejemplo del curso GitHub para DevOps.
 Necesitas Node.js 22 o superior.
 
     npm test
+
+## Equipo
+
+- Ana Torres
+- Luis Vega
