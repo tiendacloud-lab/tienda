@@ -10,6 +10,6 @@ permissions:
 
 jobs:
   node:
-    uses: tiendacloud-lab/.github/workflows/node.yml@main
+    uses: tiendacloud-lab/.github/.github/workflows/node.yml@main
     with:
       versiones: "[24]"
